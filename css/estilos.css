@@ -1,0 +1,17 @@
+body {
+    background-color: turquoise;
+
+}
+p {
+    color: beige;
+}
+h1 {
+    color: rgb(218, 0, 0);
+    font-size: 60px;
+}
+div {
+    width: 400px;
+    box-shadow: 2px 4px 10px rgb(61, 0, 160);
+    margin: 10px;
+    padding: 20px;
+}
